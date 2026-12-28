@@ -13,8 +13,19 @@ Currently dabbling in the world of open source projects, so I will be much more 
 - **Other**: REST API, GraphQL, Firebase, Jenkins
 - 
 ## 👨‍🏭Current Work
+Currently working at Capital One, contributing to technology-driven initiatives within the financial services industry.
 
-I'm currently working at BMW in the digitalization team in projects related to improve processes related to the logistics of vehicle distribution planning in San Luis Potosi plant, using ML techniques and cloud technologies (AWS). My main goal is always to create lasting and efficient solutions for the customer.
+Focused on:
+
+    Developing and maintaining software solutions in an enterprise environment.
+    Applying software engineering principles to build scalable and reliable applications.
+    Collaborating with cross-functional teams to deliver technical solutions.
+    Continuously improving technical skills and exploring modern technologies.
+
+Para hacerla realmente representativa de tu puesto, necesito saber algo: ¿cuál es tu job title en Capital One y qué tecnologías utilizas en tu día a día?
+
+Con eso puedo convertirla en una descripción mucho más sólida, con lenguaje de ingeniería y estilo de perfil de GitHub profesional, sin revelar información interna o confidencial de Capital One.
+
 
 ## 📈 GitHub Stats
 
