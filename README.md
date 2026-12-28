@@ -1,6 +1,6 @@
 # Hi, I'm Noe 👋
 
-An **Information Technology Engineer** with experience in **Full-Stack development** and **Data Science**. I am passionate about solving complex problems through the use of technology and improving the end-user experience.
+An **Information Technology Engineer** with experience in **Full-Stack development** and **Data Engineering**. I am passionate about solving complex problems through the use of technology and improving the end-user experience.
 Currently dabbling in the world of open source projects, so I will be much more active here.
 
 ## 🔧 Technologies & Tools
