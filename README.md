@@ -17,10 +17,10 @@ Currently working at Capital One, contributing to technology-driven initiatives 
 
 Focused on:
 
-    Developing and maintaining software solutions in an enterprise environment.
-    Applying software engineering principles to build scalable and reliable applications.
-    Collaborating with cross-functional teams to deliver technical solutions.
-    Continuously improving technical skills and exploring modern technologies.
+- Developing and maintaining software solutions in an enterprise environment.
+- Applying software engineering principles to build scalable and reliable applications.
+- Collaborating with cross-functional teams to deliver technical solutions.
+- Continuously improving technical skills and exploring modern technologies.
 
 Para hacerla realmente representativa de tu puesto, necesito saber algo: ¿cuál es tu job title en Capital One y qué tecnologías utilizas en tu día a día?
 
