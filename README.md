@@ -22,10 +22,6 @@ Focused on:
 - Collaborating with cross-functional teams to deliver technical solutions.
 - Continuously improving technical skills and exploring modern technologies.
 
-Para hacerla realmente representativa de tu puesto, necesito saber algo: ¿cuál es tu job title en Capital One y qué tecnologías utilizas en tu día a día?
-
-Con eso puedo convertirla en una descripción mucho más sólida, con lenguaje de ingeniería y estilo de perfil de GitHub profesional, sin revelar información interna o confidencial de Capital One.
-
 
 ## 📈 GitHub Stats
 
